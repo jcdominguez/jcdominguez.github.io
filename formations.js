@@ -42,6 +42,25 @@ window.FORMATIONS = {
       "num": "02"
     },
     {
+      "titre": "Jakarta EE",
+      "modules": [
+        "La plateforme Jakarta EE : conteneurs, composants et serveurs d’applications",
+        "Servlets : cycle de vie, sessions, filtres et listeners",
+        "Injection de dépendances avec CDI",
+        "Couche de présentation avec Facelets (JSF)",
+        "Persistance avec JPA",
+        "Logique métier avec EJB : transactions et sécurité",
+        "Services web SOAP et REST"
+      ],
+      "sousTitre": "Applications web d’entreprise, du servlet aux services web",
+      "categorie": "Java",
+      "niveau": "Intermédiaire",
+      "prerequis": "Java et POO, bases HTTP et SQL",
+      "public": "Développeurs et architectes en charge d’applications d’entreprise.",
+      "objectif": "Concevoir les couches persistance, métier et web d’une application d’entreprise sur un serveur Jakarta EE.",
+      "num": "03"
+    },
+    {
       "titre": "SQL",
       "modules": [
         "Modélisation relationnelle : MCD, MLD et normalisation",
@@ -58,7 +77,7 @@ window.FORMATIONS = {
       "prerequis": "Aucun",
       "public": "Tous publics techniques.",
       "objectif": "Modéliser une base relationnelle et l’interroger efficacement avec SQL sur MySQL ou PostgreSQL.",
-      "num": "03"
+      "num": "04"
     },
     {
       "titre": "Développement web",
@@ -76,7 +95,7 @@ window.FORMATIONS = {
       "prerequis": "Aucun",
       "public": "Débutants en frontend web.",
       "objectif": "Construire des pages web accessibles et responsives, puis les rendre dynamiques avec JavaScript.",
-      "num": "04"
+      "num": "05"
     },
     {
       "titre": "DDD",
@@ -94,7 +113,7 @@ window.FORMATIONS = {
       "prerequis": "Expérience en développement objet",
       "public": "Développeurs confirmés, tech leads.",
       "objectif": "Aligner le code sur le métier et structurer une application autour de son domaine.",
-      "num": "05"
+      "num": "06"
     },
     {
       "titre": "Test Driven Development en Java",
@@ -112,7 +131,7 @@ window.FORMATIONS = {
       "prerequis": "Java et POO",
       "public": "Développeurs Java.",
       "objectif": "Adopter le cycle red-green-refactor et concevoir un code testable par construction.",
-      "num": "06"
+      "num": "07"
     },
     {
       "titre": "Spring - Programmation réactive",
@@ -130,7 +149,7 @@ window.FORMATIONS = {
       "prerequis": "Spring Boot",
       "public": "Développeurs Spring.",
       "objectif": "Construire des services non bloquants et maîtriser les flux réactifs avec Reactor.",
-      "num": "07"
+      "num": "08"
     },
     {
       "titre": "NoSQL",
@@ -150,7 +169,7 @@ window.FORMATIONS = {
       "prerequis": "Notions de bases de données",
       "public": "Personnes ayant des bases en SQL et souhaitant découvrir les bases NoSQL et leurs usages.",
       "objectif": "Comprendre les familles NoSQL, choisir selon le cas d’usage et exploiter MongoDB.",
-      "num": "08"
+      "num": "09"
     }
   ]
 };
